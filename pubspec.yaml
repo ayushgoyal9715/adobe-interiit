@@ -1,0 +1,74 @@
+name: adobe_inter_iit
+description: Clean Flutter starter skeleton.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.0.7
+  onnxruntime_v2: ^1.23.2+1
+  image: ^4.1.7
+  color_models: ^2.0.0
+  image_gallery_saver_plus: ^4.0.1
+  http: ^1.1.0
+  lottie: ^3.1.0
+  native_exif: ^0.6.2
+  flutter_riverpod: ^2.5.1
+  flutter_dotenv: ^5.1.0
+  speech_to_text: ^7.0.0
+  google_generative_ai: ^0.4.5
+  liquid_glass_renderer: ^0.2.0-dev.4
+  flutter_animate: ^4.5.0
+  path_provider: ^2.1.0
+  share_plus: ^10.1.2
+  google_fonts: ^6.1.0
+  dotted_border: ^2.0.0+3
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/logo and bg/icon.png"
+  macos:
+    generate: true
+    image_path: "assets/logo and bg/icon.png"
+  windows:
+    generate: true
+    image_path: "assets/logo and bg/icon.png"
+  image_path: "assets/logo and bg/icon.png"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/logo and bg/icon.png"
+  android_adaptive_icon_foreground: "assets/logo and bg/icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/placeholder.jpg
+    - assets/thumb1.jpg
+    - assets/thumb2.jpg
+    - assets/thumb3.jpg
+    - assets/logo and bg/home_screen_bg.png
+    - assets/logo and bg/icon.png
+    - assets/logo and bg/Spatia.png
+    - assets/logo and bg/logo1.png
+    - assets/masking/mobile_sam_image_encoder.onnx
+    - assets/masking/mobile_sam.onnx
+    - assets/depth/depth_anything_v2_vits.onnx
+    - assets/ddcolor/model.onnx
+    - assets/ddcolor/model.data
+    - assets/lottie/Loading Lottie animation.json
+    - assets/lottie/Loading Dots Blue.json
+    - assets/.env
+    - assets/png/
